@@ -12,6 +12,12 @@ cabled Ledger works wirelessly and unmodified.
 It then goes two steps further, using the device as a signing oracle for things
 Ledger's own apps will not do over Bluetooth.
 
+**[⬇ Download LedgerWalletConnector-1.0.0-setup.exe](https://github.com/kesherionlabs-miiicmueller/LedgerWalletConnector/releases/latest/download/LedgerWalletConnector-1.0.0-setup.exe)**
+— per-user, no administrator rights. Read
+**[Installation](Installation)** first: the one prerequisite,
+[usbip-win2 0.9.7.7](https://github.com/vadimgrn/usbip-win2/releases/tag/v0.9.7.7),
+does need elevation and is pinned to that exact version for a reason.
+
 ## What it does
 
 | | What you get | Verified against |

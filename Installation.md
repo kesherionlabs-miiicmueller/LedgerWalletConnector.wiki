@@ -23,13 +23,16 @@ nothing important in at that moment. Nothing else here needs elevation:
 
 ## Installing the bridge
 
-Download the installer from
-[Releases](https://github.com/kesherionlabs-miiicmueller/LedgerWalletConnector/releases)
-and run it. It installs **per-user, without administrator rights**, into
+**[Download LedgerWalletConnector-1.0.0-setup.exe](https://github.com/kesherionlabs-miiicmueller/LedgerWalletConnector/releases/latest/download/LedgerWalletConnector-1.0.0-setup.exe)**
+(40 MB) — or pick it from
+[Releases](https://github.com/kesherionlabs-miiicmueller/LedgerWalletConnector/releases).
+
+Run it. It installs **per-user, without administrator rights**, into
 `%LOCALAPPDATA%\Programs\Ledger Wallet Connector`, and offers to start with
 Windows. If usbip-win2 is missing it says so and points at the right release.
 
-To build from source instead, see **[Development](Development)**.
+The installer is unsigned, so SmartScreen will warn about it: **More info** →
+**Run anyway**. To build from source instead, see **[Development](Development)**.
 
 ## First run
 
